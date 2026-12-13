@@ -1,0 +1,10 @@
+{
+  "description": "Manage fleet vehicles, maintenance, and driver workflows in one place, helping fleet teams track utilization, persist records, and keep operations organized.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
